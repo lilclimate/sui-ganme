@@ -1,0 +1,14 @@
+{
+  "name": "sui-rps-client",
+  "version": "0.1.0",
+  "main": "App.js",
+  "scripts": {
+    "start": "echo 'Run React Native bundler'",
+    "test": "echo \"No tests\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-native-web": "^0.19.8"
+  }
+}
