@@ -1,0 +1,16 @@
+{
+  "name": "sui-rps-server",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests\""
+  },
+  "dependencies": {
+    "koa": "^2.14.2",
+    "koa-bodyparser": "^4.3.0",
+    "mongoose": "^7.0.0",
+    "@mysten/sui.js": "^0.50.0",
+    "@koa/router": "^10.1.1"
+  }
+}
